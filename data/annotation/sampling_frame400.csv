@@ -1,0 +1,401 @@
+﻿eid,completion_status,evidence_type,hit,fusion_flag,window_scope
+EID10419,Completed,DIAGNOSTIC,Hit,Fusion,ABSTRACT
+EID9821,Completed,DIAGNOSTIC,Hit,Fusion,ABSTRACT
+EID1276,Completed,DIAGNOSTIC,Hit,Fusion,ABSTRACT
+EID9596,Completed,ONCOGENIC,Hit,Fusion,ABSTRACT
+EID6130,Completed,ONCOGENIC,Hit,Fusion,ABSTRACT
+EID15,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID43,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID44,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID45,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID14,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID4727,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID7809,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID20,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID6429,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID4523,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID7139,Completed,PREDICTIVE,Hit,Non-fusion,ABSTRACT
+EID7776,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID4807,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID7689,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID1975,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID7621,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID7634,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID4387,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID9083,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID21,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID4609,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID19,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID8092,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID3757,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID2657,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID7356,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID1767,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID36,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID1703,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID316,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID3015,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID4487,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID4024,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID1526,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID1422,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID892,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID7309,Completed,PREDICTIVE,Hit,Fusion,ABSTRACT
+EID1871,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID8571,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID5679,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID5852,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID5367,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID8585,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID5251,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID4965,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID4947,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID10700,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID10701,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID8817,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID9104,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID5205,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID6550,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID6706,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID6714,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID5514,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID9976,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID9979,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID6485,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID8394,Completed,PREDISPOSING,Hit,Non-fusion,ABSTRACT
+EID5768,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5772,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID8806,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5429,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5454,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5358,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5653,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5291,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5309,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5310,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID6763,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5096,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID6419,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID6425,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID10642,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5169,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5734,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID5740,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID8613,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID6024,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID8213,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID6668,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID8760,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID7734,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID6509,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID6512,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID10213,Completed,PREDISPOSING,Hit,Fusion,ABSTRACT
+EID107,Completed,PROGNOSTIC,Hit,Non-fusion,ABSTRACT
+EID514,Completed,PROGNOSTIC,Hit,Non-fusion,ABSTRACT
+EID9720,Completed,PROGNOSTIC,Hit,Fusion,ABSTRACT
+EID165,Completed,PROGNOSTIC,Hit,Fusion,ABSTRACT
+EID194,Completed,PROGNOSTIC,Hit,Fusion,ABSTRACT
+EID626,Not completed,PROGNOSTIC,Hit,Fusion,ABSTRACT
+EID10611,Not completed,DIAGNOSTIC,Hit,Fusion,FULLTEXT
+EID9485,Not completed,DIAGNOSTIC,Hit,Fusion,FULLTEXT
+EID9178,Not completed,DIAGNOSTIC,Hit,Fusion,FULLTEXT
+EID10669,Not completed,DIAGNOSTIC,Hit,Fusion,FULLTEXT
+EID9829,Not completed,ONCOGENIC,Hit,Fusion,FULLTEXT
+EID4296,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID1501,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID18,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID2906,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID34,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID42,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID58,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID17,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID7195,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID822,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID11,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID7016,Not completed,PREDICTIVE,Hit,Non-fusion,FULLTEXT
+EID7813,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID39,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID48,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID8918,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1549,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID38,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID7298,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID8069,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID5828,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID967,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID2644,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID6270,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID3776,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID4608,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1458,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID8852,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1171,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID7605,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID841,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID10635,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID13,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID9555,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID6001,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID32,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID33,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID7686,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID4406,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID9249,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID7566,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID8084,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID35,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1520,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID947,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1456,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1105,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID40,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID41,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID7018,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID7861,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID6275,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID7128,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1632,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID4559,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID7144,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID10797,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID8501,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID10363,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1980,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID9023,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID1923,Not completed,PREDICTIVE,Hit,Fusion,FULLTEXT
+EID6826,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID6834,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID6846,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID6850,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID5396,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID7172,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID8172,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID6629,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID5012,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID6555,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID6562,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID6593,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID9904,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID9931,Not completed,PREDISPOSING,Hit,Non-fusion,FULLTEXT
+EID10821,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID10720,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID10722,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID5393,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID5868,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID8135,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID8327,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID10815,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID10860,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID10738,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID9345,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID5491,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID9423,Not completed,PREDISPOSING,Hit,Fusion,FULLTEXT
+EID1636,Not completed,PROGNOSTIC,Hit,Non-fusion,FULLTEXT
+EID1638,Not completed,PROGNOSTIC,Hit,Non-fusion,FULLTEXT
+EID499,Not completed,PROGNOSTIC,Hit,Non-fusion,FULLTEXT
+EID1300,Not completed,PROGNOSTIC,Hit,Fusion,FULLTEXT
+EID656,Not completed,PROGNOSTIC,Hit,Fusion,FULLTEXT
+EID509,Not completed,PROGNOSTIC,Hit,Fusion,FULLTEXT
+EID1053,Not completed,PROGNOSTIC,Hit,Fusion,FULLTEXT
+EID7238,Not completed,PROGNOSTIC,Hit,Fusion,FULLTEXT
+EID64,Not completed,PROGNOSTIC,Hit,Fusion,FULLTEXT
+EID6083,Not completed,DIAGNOSTIC,Miss,Non-fusion,
+EID2890,Not completed,DIAGNOSTIC,Miss,Fusion,
+EID6968,Not completed,DIAGNOSTIC,Miss,Fusion,
+EID7961,Not completed,DIAGNOSTIC,Miss,Fusion,
+EID9248,Not completed,DIAGNOSTIC,Miss,Fusion,
+EID9475,Not completed,DIAGNOSTIC,Miss,Fusion,
+EID9850,Not completed,DIAGNOSTIC,Miss,Fusion,
+EID7118,Not completed,ONCOGENIC,Miss,Non-fusion,
+EID10346,Not completed,ONCOGENIC,Miss,Fusion,
+EID5894,Not completed,ONCOGENIC,Miss,Fusion,
+EID7549,Not completed,ONCOGENIC,Miss,Fusion,
+EID8936,Not completed,ONCOGENIC,Miss,Fusion,
+EID9478,Not completed,ONCOGENIC,Miss,Fusion,
+EID9558,Not completed,ONCOGENIC,Miss,Fusion,
+EID10073,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID16,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID1743,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID1801,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID2292,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID2395,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID2434,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID2494,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID268,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID2834,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID3018,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID3770,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID3812,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID4019,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID4047,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID4256,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID4640,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID4647,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID4827,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID5113,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID6037,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID652,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID7394,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID7408,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID7516,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID755,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID808,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID8281,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID909,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID9489,Not completed,PREDICTIVE,Miss,Non-fusion,
+EID1011,Not completed,PREDICTIVE,Miss,Fusion,
+EID10145,Not completed,PREDICTIVE,Miss,Fusion,
+EID1025,Not completed,PREDICTIVE,Miss,Fusion,
+EID10353,Not completed,PREDICTIVE,Miss,Fusion,
+EID1139,Not completed,PREDICTIVE,Miss,Fusion,
+EID1160,Not completed,PREDICTIVE,Miss,Fusion,
+EID1167,Not completed,PREDICTIVE,Miss,Fusion,
+EID1172,Not completed,PREDICTIVE,Miss,Fusion,
+EID127,Not completed,PREDICTIVE,Miss,Fusion,
+EID1305,Not completed,PREDICTIVE,Miss,Fusion,
+EID1372,Not completed,PREDICTIVE,Miss,Fusion,
+EID1455,Not completed,PREDICTIVE,Miss,Fusion,
+EID1493,Not completed,PREDICTIVE,Miss,Fusion,
+EID1626,Not completed,PREDICTIVE,Miss,Fusion,
+EID1678,Not completed,PREDICTIVE,Miss,Fusion,
+EID1739,Not completed,PREDICTIVE,Miss,Fusion,
+EID2012,Not completed,PREDICTIVE,Miss,Fusion,
+EID2018,Not completed,PREDICTIVE,Miss,Fusion,
+EID2045,Not completed,PREDICTIVE,Miss,Fusion,
+EID2046,Not completed,PREDICTIVE,Miss,Fusion,
+EID2079,Not completed,PREDICTIVE,Miss,Fusion,
+EID2162,Not completed,PREDICTIVE,Miss,Fusion,
+EID2206,Not completed,PREDICTIVE,Miss,Fusion,
+EID2207,Not completed,PREDICTIVE,Miss,Fusion,
+EID2339,Not completed,PREDICTIVE,Miss,Fusion,
+EID2364,Not completed,PREDICTIVE,Miss,Fusion,
+EID2454,Not completed,PREDICTIVE,Miss,Fusion,
+EID2472,Not completed,PREDICTIVE,Miss,Fusion,
+EID2498,Not completed,PREDICTIVE,Miss,Fusion,
+EID251,Not completed,PREDICTIVE,Miss,Fusion,
+EID2511,Not completed,PREDICTIVE,Miss,Fusion,
+EID2594,Not completed,PREDICTIVE,Miss,Fusion,
+EID2598,Not completed,PREDICTIVE,Miss,Fusion,
+EID2599,Not completed,PREDICTIVE,Miss,Fusion,
+EID2609,Not completed,PREDICTIVE,Miss,Fusion,
+EID2617,Not completed,PREDICTIVE,Miss,Fusion,
+EID2641,Not completed,PREDICTIVE,Miss,Fusion,
+EID2816,Not completed,PREDICTIVE,Miss,Fusion,
+EID2826,Not completed,PREDICTIVE,Miss,Fusion,
+EID2849,Not completed,PREDICTIVE,Miss,Fusion,
+EID2900,Not completed,PREDICTIVE,Miss,Fusion,
+EID2904,Not completed,PREDICTIVE,Miss,Fusion,
+EID3000,Not completed,PREDICTIVE,Miss,Fusion,
+EID301,Not completed,PREDICTIVE,Miss,Fusion,
+EID314,Not completed,PREDICTIVE,Miss,Fusion,
+EID3708,Not completed,PREDICTIVE,Miss,Fusion,
+EID3759,Not completed,PREDICTIVE,Miss,Fusion,
+EID3796,Not completed,PREDICTIVE,Miss,Fusion,
+EID3811,Not completed,PREDICTIVE,Miss,Fusion,
+EID3873,Not completed,PREDICTIVE,Miss,Fusion,
+EID3887,Not completed,PREDICTIVE,Miss,Fusion,
+EID3941,Not completed,PREDICTIVE,Miss,Fusion,
+EID3962,Not completed,PREDICTIVE,Miss,Fusion,
+EID4096,Not completed,PREDICTIVE,Miss,Fusion,
+EID4124,Not completed,PREDICTIVE,Miss,Fusion,
+EID4125,Not completed,PREDICTIVE,Miss,Fusion,
+EID4190,Completed,PREDICTIVE,Miss,Fusion,
+EID4266,Completed,PREDICTIVE,Miss,Fusion,
+EID4325,Completed,PREDICTIVE,Miss,Fusion,
+EID4339,Completed,PREDICTIVE,Miss,Fusion,
+EID4506,Completed,PREDICTIVE,Miss,Fusion,
+EID453,Completed,PREDICTIVE,Miss,Fusion,
+EID4570,Completed,PREDICTIVE,Miss,Fusion,
+EID4573,Completed,PREDICTIVE,Miss,Fusion,
+EID4629,Completed,PREDICTIVE,Miss,Fusion,
+EID4648,Completed,PREDICTIVE,Miss,Fusion,
+EID4665,Completed,PREDICTIVE,Miss,Fusion,
+EID4722,Completed,PREDICTIVE,Miss,Fusion,
+EID4724,Completed,PREDICTIVE,Miss,Fusion,
+EID4742,Completed,PREDICTIVE,Miss,Fusion,
+EID4774,Completed,PREDICTIVE,Miss,Fusion,
+EID4785,Completed,PREDICTIVE,Miss,Fusion,
+EID5348,Completed,PREDICTIVE,Miss,Fusion,
+EID5530,Completed,PREDICTIVE,Miss,Fusion,
+EID5815,Completed,PREDICTIVE,Miss,Fusion,
+EID5821,Completed,PREDICTIVE,Miss,Fusion,
+EID5930,Completed,PREDICTIVE,Miss,Fusion,
+EID5983,Completed,PREDICTIVE,Miss,Fusion,
+EID6183,Completed,PREDICTIVE,Miss,Fusion,
+EID6281,Completed,PREDICTIVE,Miss,Fusion,
+EID6375,Completed,PREDICTIVE,Miss,Fusion,
+EID6399,Completed,PREDICTIVE,Miss,Fusion,
+EID6438,Completed,PREDICTIVE,Miss,Fusion,
+EID689,Completed,PREDICTIVE,Miss,Fusion,
+EID6977,Completed,PREDICTIVE,Miss,Fusion,
+EID6985,Completed,PREDICTIVE,Miss,Fusion,
+EID7015,Completed,PREDICTIVE,Miss,Fusion,
+EID7088,Completed,PREDICTIVE,Miss,Fusion,
+EID7097,Completed,PREDICTIVE,Miss,Fusion,
+EID7261,Completed,PREDICTIVE,Miss,Fusion,
+EID7264,Completed,PREDICTIVE,Miss,Fusion,
+EID7316,Completed,PREDICTIVE,Miss,Fusion,
+EID736,Completed,PREDICTIVE,Miss,Fusion,
+EID7386,Completed,PREDICTIVE,Miss,Fusion,
+EID7413,Completed,PREDICTIVE,Miss,Fusion,
+EID7444,Completed,PREDICTIVE,Miss,Fusion,
+EID7474,Completed,PREDICTIVE,Miss,Fusion,
+EID761,Completed,PREDICTIVE,Miss,Fusion,
+EID768,Completed,PREDICTIVE,Miss,Fusion,
+EID7709,Completed,PREDICTIVE,Miss,Fusion,
+EID776,Completed,PREDICTIVE,Miss,Fusion,
+EID7760,Completed,PREDICTIVE,Miss,Fusion,
+EID777,Completed,PREDICTIVE,Miss,Fusion,
+EID789,Completed,PREDICTIVE,Miss,Fusion,
+EID7900,Completed,PREDICTIVE,Miss,Fusion,
+EID7911,Completed,PREDICTIVE,Miss,Fusion,
+EID7970,Completed,PREDICTIVE,Miss,Fusion,
+EID8010,Completed,PREDICTIVE,Miss,Fusion,
+EID8277,Completed,PREDICTIVE,Miss,Fusion,
+EID8329,Completed,PREDICTIVE,Miss,Fusion,
+EID846,Completed,PREDICTIVE,Miss,Fusion,
+EID876,Completed,PREDICTIVE,Miss,Fusion,
+EID921,Completed,PREDICTIVE,Miss,Fusion,
+EID9224,Completed,PREDICTIVE,Miss,Fusion,
+EID9303,Completed,PREDICTIVE,Miss,Fusion,
+EID10214,Completed,PREDISPOSING,Miss,Non-fusion,
+EID10303,Completed,PREDISPOSING,Miss,Non-fusion,
+EID5565,Completed,PREDISPOSING,Miss,Non-fusion,
+EID6360,Completed,PREDISPOSING,Miss,Non-fusion,
+EID8495,Completed,PREDISPOSING,Miss,Non-fusion,
+EID9005,Completed,PREDISPOSING,Miss,Non-fusion,
+EID9025,Completed,PREDISPOSING,Miss,Non-fusion,
+EID9050,Completed,PREDISPOSING,Miss,Non-fusion,
+EID9051,Completed,PREDISPOSING,Miss,Non-fusion,
+EID9126,Completed,PREDISPOSING,Miss,Non-fusion,
+EID10105,Completed,PREDISPOSING,Miss,Fusion,
+EID10687,Completed,PREDISPOSING,Miss,Fusion,
+EID10711,Completed,PREDISPOSING,Miss,Fusion,
+EID5798,Completed,PREDISPOSING,Miss,Fusion,
+EID6499,Completed,PREDISPOSING,Miss,Fusion,
+EID6524,Completed,PREDISPOSING,Miss,Fusion,
+EID6599,Completed,PREDISPOSING,Miss,Fusion,
+EID6700,Completed,PREDISPOSING,Miss,Fusion,
+EID8490,Completed,PREDISPOSING,Miss,Fusion,
+EID8534,Completed,PREDISPOSING,Miss,Fusion,
+EID8541,Completed,PREDISPOSING,Miss,Fusion,
+EID8665,Completed,PREDISPOSING,Miss,Fusion,
+EID8714,Completed,PREDISPOSING,Miss,Fusion,
+EID361,Completed,PROGNOSTIC,Miss,Non-fusion,
+EID371,Completed,PROGNOSTIC,Miss,Non-fusion,
+EID389,Completed,PROGNOSTIC,Miss,Non-fusion,
+EID397,Completed,PROGNOSTIC,Miss,Non-fusion,
+EID6389,Completed,PROGNOSTIC,Miss,Non-fusion,
+EID7977,Completed,PROGNOSTIC,Miss,Non-fusion,
+EID1168,Completed,PROGNOSTIC,Miss,Fusion,
+EID324,Completed,PROGNOSTIC,Miss,Fusion,
+EID398,Completed,PROGNOSTIC,Miss,Fusion,
+EID4844,Completed,PROGNOSTIC,Miss,Fusion,
+EID6440,Completed,PROGNOSTIC,Miss,Fusion,
+EID69,Completed,PROGNOSTIC,Miss,Fusion,
+EID7364,Completed,PROGNOSTIC,Miss,Fusion,
+EID7445,Completed,PROGNOSTIC,Miss,Fusion,
+EID7888,Not completed,PROGNOSTIC,Miss,Fusion,
+EID9170,Not completed,PROGNOSTIC,Miss,Fusion,
+EID973,Not completed,PROGNOSTIC,Miss,Fusion,
+EID9749,Not completed,PROGNOSTIC,Miss,Fusion,

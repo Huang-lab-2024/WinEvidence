@@ -1,0 +1,14 @@
+numpy
+pandas
+regex
+ujson
+pyahocorasick
+openpyxl
+scipy
+matplotlib
+Pillow
+python-docx
+psutil
+tqdm
+transformers==4.56.1
+torch==2.8.0

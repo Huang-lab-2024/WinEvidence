@@ -1,0 +1,11 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local experiment output
+/runs/
+
+# Restored large data; compressed versions are tracked instead
+/data/raw/pubtator.xml
+/data/lexicons/variant_alias.json
