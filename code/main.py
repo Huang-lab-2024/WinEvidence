@@ -7,8 +7,8 @@ import json
 import subprocess
 import sys
 
-ROOT=Path(__file__).resolve().parent
-CODE=ROOT/'code'
+CODE=Path(__file__).resolve().parent
+ROOT=CODE.parent
 RAW=ROOT/'data/raw'
 LEX=ROOT/'data/lexicons'
 ANN=ROOT/'data/annotation'
@@ -59,7 +59,7 @@ def main():
             flags=[]
             for label,mode in [('WinEvidence','full'),('Sentence','sentence'),('BM25','bm25'),('MedCPT','medcpt'),('BGE','bge')]: flags+=['--model',label,out/f'eval_{mode}.csv']
             run('evaluate_subgroups.py','--civic_csv',RAW/'civic.csv','--ptc_sents_jsonl',out/'sentences.jsonl',*flags,'--out_dir',out/'subgroups')
-        elif step=='annotation': run('analyze_annotation_agreement.py','--input_xlsx',ANN/'annotation_reworked.xlsx','--out_dir',out/'agreement')
+        elif step=='annotation': run('analyze_annotation_agreement.py','--input_xlsx',ANN/'annotations.xlsx','--out_dir',out/'agreement')
         elif step=='completion': run('analyze_completion_bias.py','--frame400',ANN/'sampling_frame400.csv','--completed192',ANN/'gold.csv','--out_dir',out/'completion_bias')
         elif step=='errors': run('top1_error_analysis.py','--eval_csv',out/'eval_full.csv','--prediction_jsonl',out/'prediction_full.jsonl','--no_variant_eval_csv',out/'eval_no_variant.csv','--gold_csv',ANN/'gold.csv','--out_detail',out/'errors.csv','--out_summary',out/'errors.json','--out_report',out/'errors.md')
     steps=['check','sentences','entities','windows','rank','evaluate']

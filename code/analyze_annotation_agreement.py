@@ -6,10 +6,25 @@ import random
 import re
 from collections import Counter
 from difflib import SequenceMatcher
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+
+def read_annotations(path, sheet=None):
+    with pd.ExcelFile(path) as book:
+        if sheet is None:
+            sheet = "Annotation Data Summary" if "Annotation Data Summary" in book.sheet_names else "标注数据汇总表"
+        data = book.parse(sheet)
+    return data.rename(columns={
+        "No.": "序号", "Evidence Type": "证据类型",
+        "Annotator A Score": "标注员A评分", "Annotator B Score": "标注员B评分",
+        "Annotator A Evidence Window": "标注员A证据窗口",
+        "Annotator B Evidence Window": "标注员B证据窗口",
+        "Score Consistency": "评分一致性", "Window Consistency": "窗口一致性",
+    })
 
 
 def numeric(series):
@@ -143,6 +158,8 @@ def tokens(value):
     return re.findall(r"[a-z0-9]+", norm_text(value))
 
 
+# Bootstrap resampling repeatedly compares the same pairs of texts.
+@lru_cache(maxsize=512)
 def window_pair(a, b):
     na, nb = norm_text(a), norm_text(b)
     if not na or not nb:
@@ -213,16 +230,17 @@ def analyze_subset(frame, group_dimension, group, samples, seed):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input_xlsx", required=True)
-    ap.add_argument("--sheet", default="标注数据汇总表")
+    ap.add_argument("--sheet", help="Worksheet name (auto-detect English or Chinese by default)")
     ap.add_argument("--bootstrap_samples", type=int, default=10000)
     ap.add_argument("--seed", type=int, default=20260816)
     ap.add_argument("--out_dir", required=True)
     args = ap.parse_args()
-    data = pd.read_excel(args.input_xlsx, sheet_name=args.sheet)
+    data = read_annotations(args.input_xlsx, args.sheet)
     out = Path(args.out_dir); out.mkdir(parents=True, exist_ok=True)
 
     subsets = [analyze_subset(data, "overall", "All", args.bootstrap_samples, args.seed)]
-    for dim in ["审核组", "证据类型"]:
+    review_group = ["审核组"] if "审核组" in data else []
+    for dim in [*review_group, "证据类型"]:
         for i, (name, frame) in enumerate(data.groupby(dim, dropna=False)):
             # Subgroup estimates are descriptive; bootstrap CIs are reserved for
             # the prespecified overall analysis to avoid unstable small-stratum
@@ -232,7 +250,7 @@ def main():
     result.to_csv(out / "agreement_metrics_overall_by_group_and_type.csv", index=False, encoding="utf-8-sig")
 
     # Row-level audit of score/window definitions and recorded flags.
-    audit = data[["序号", "审核组", "EID", "证据类型", "标注员A评分", "标注员B评分", "评分一致性",
+    audit = data[["序号", *review_group, "EID", "证据类型", "标注员A评分", "标注员B评分", "评分一致性",
                   "标注员A证据窗口", "标注员B证据窗口", "窗口一致性"]].copy()
     a, b = numeric(audit["标注员A评分"]), numeric(audit["标注员B评分"])
     audit["numeric_score_pair"] = a.notna() & b.notna()
@@ -244,11 +262,12 @@ def main():
     audit["window_token_f1"] = [p["token_f1"] if p else np.nan for p in wpairs]
     audit.to_csv(out / "agreement_row_level_audit.csv", index=False, encoding="utf-8-sig")
 
-    recorded_score = data["评分一致性"].map({"是": True, "否": False})
-    recorded_window = data["窗口一致性"].map({"是": True, "否": False})
+    flags = {"是": True, "否": False, "Yes": True, "No": False}
+    recorded_score = data["评分一致性"].map(flags)
+    recorded_window = data["窗口一致性"].map(flags)
     score_valid = recorded_score.notna() & a.notna() & b.notna()
-    recorded_score_bool = recorded_score.fillna(False).astype(bool)
-    recorded_window_bool = recorded_window.fillna(False).astype(bool)
+    recorded_score_bool = recorded_score.eq(True)
+    recorded_window_bool = recorded_window.eq(True)
     exact_window = pd.Series([bool(p["exact"]) if p else np.nan for p in wpairs])
     window_valid = recorded_window.notna() & exact_window.notna()
     qc = {
